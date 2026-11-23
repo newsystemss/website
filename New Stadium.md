@@ -6,17 +6,17 @@ See our opening hours, events, and programming below.
 
 # Weekly Events
 
-Monday November 16: [Accidents on Purpose](https://irid.space/course/#accidents-on-purpose-creative-practice-in-an-uncertain-world)
-Wednesday November 18: [Don't Quit Your Day Job ](https://luma.com/kv8glgsn)
-Thursday November 19: [Open House](https://luma.com/stadium219)
-Friday November 20: [Search Infrastructure ](https://luma.com/m6yybqs5)
-Saturday November 21: [Human Friends App Launch](https://luma.com/new-g5wr)
-Sunday November 22: [Moving as Thinking ](https://luma.com/dtkfsewp)
+Monday November 23: [Accidents on Purpose](https://irid.space/course/#accidents-on-purpose-creative-practice-in-an-uncertain-world)
+Wednesday November 25: [Open House](https://luma.com/stadium220), [Unraveling the Algorithm](https://luma.com/unraveling-the-algo)
+Thursday November 19: [Open House](https://luma.com/stadium221)
+Saturday November 28: [Process Making](https://luma.com/bnskevbl)
+Sunday November 29: [Process Making](https://luma.com/bnskevbl), [Moving as Thinking ](https://luma.com/p1gz4tkj)
 
 To receive updates on our events, see our calendar on [Luma](https://lu.ma/newsystems)
 
 # Upcoming
-
+**ebb/flow: a visual poetry workshop** **- December 5**
+A weekend making nature-inspired visual poetry. In this hands-on intensive, you’ll explore how typography, imagery, and layout work with language to create meaning. Inspired by the ebb and flow of the tides, we’ll explore the visual rhythm and movement of words, transforming observations of the natural world into poetry that you can see as well as read.
 
 # Call for Briefs
 
