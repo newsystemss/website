@@ -6,22 +6,14 @@ See our opening hours, events, and programming below.
 
 # Weekly Events
 
-Monday November 23: [Accidents on Purpose](https://irid.space/course/#accidents-on-purpose-creative-practice-in-an-uncertain-world)
-Wednesday November 25: [Open House](https://luma.com/stadium220), [Unraveling the Algorithm](https://luma.com/unraveling-the-algo)
-Thursday November 19: [Open House](https://luma.com/stadium221)
-Saturday November 28: [Process Making](https://luma.com/bnskevbl)
-Sunday November 29: [Process Making](https://luma.com/bnskevbl), [Moving as Thinking ](https://luma.com/p1gz4tkj)
+Monday November 30: [Accidents on Purpose](https://irid.space/course/#accidents-on-purpose-creative-practice-in-an-uncertain-world)
+Wednesday December 2: [Open House](https://luma.com/stadium222), [Show & Tell: Physical Computing ](https://luma.com/bh397kow)
+Thursday December 3: [Open House](https://luma.com/stadium223)
+Friday December 4: [H.A.R.P HIFI: Speaker Building Workshop ](https://luma.com/new-y6y2)
 
 To receive updates on our events, see our calendar on [Luma](https://lu.ma/newsystems)
 
 # Upcoming
-**ebb/flow: a visual poetry workshop** **- December 5**
-A weekend making nature-inspired visual poetry. In this hands-on intensive, you’ll explore how typography, imagery, and layout work with language to create meaning. Inspired by the ebb and flow of the tides, we’ll explore the visual rhythm and movement of words, transforming observations of the natural world into poetry that you can see as well as read.
-
-**H.A.R.P Hifi: Speaker Building Workshop** **- December 4**
-​This pilot workshop program is an effort to make high-fidelity audio and the craft of loudspeaker building more accessible. By involving participants in the building process, we’re able to offer a thoughtfully designed pair of hi-fi loudspeakers without the typical retail cost of a finished system.
-
-​Throughout the evening, you'll be guided through assembling the cabinets, wiring the crossovers and installing the individual components, while gaining an understanding of how loudspeakers work.
 
 **A Boys War The Archaeology of Family Public Lecture**
 Postponed until further notice.
