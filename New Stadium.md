@@ -6,17 +6,13 @@ See our opening hours, events, and programming below.
 
 # Weekly Events
 
-Monday November 30: [Accidents on Purpose](https://irid.space/course/#accidents-on-purpose-creative-practice-in-an-uncertain-world)
-Wednesday December 2: [Open House](https://luma.com/stadium222), [Show & Tell: Physical Computing ](https://luma.com/bh397kow)
-Thursday December 3: [Open House](https://luma.com/stadium223)
-Friday December 4: [H.A.R.P HIFI: Speaker Building Workshop ](https://luma.com/new-y6y2)
+Monday December 7: [Accidents on Purpose](https://irid.space/course/#accidents-on-purpose-creative-practice-in-an-uncertain-world)
+Wednesday December 9: [Open House](https://luma.com/stadium224)
+Thursday December 10: [Open House](https://luma.com/stadium225), [Final Research](https://luma.com/rominamalta)
+Friday December 11: [Sharing Together](https://luma.com/eewmdo43)
 
 To receive updates on our events, see our calendar on [Luma](https://lu.ma/newsystems)
 
-# Upcoming
-
-**A Boys War The Archaeology of Family Public Lecture**
-Postponed until further notice.
 # Call for Briefs
 
 We want to use New Stadium as a space to generate outsized impact. We are always experimenting and learning. We are extremely grateful for our community.
