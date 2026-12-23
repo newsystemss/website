@@ -4,3 +4,9 @@
 
 [build.environment]
   NODE_VERSION = "20"
+
+# New Stadium closed (December 2026): old links go to the homepage
+[[redirects]]
+  from = "/newstadium"
+  to = "/"
+  status = 301
